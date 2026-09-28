@@ -1,0 +1,86 @@
+{
+  "version": 2,
+  "template_version": "7ffa5ebee0a6d05c86c7",
+  "page_size": 20,
+  "site_id": "cad86584fab97a245881f41d",
+  "owner": "cracnqq",
+  "repo": "page-634152b2f80d0c4dde304892",
+  "title": "青云梯",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "634152b2f80d0c4dde304892",
+      "a": "青云梯",
+      "b": "",
+      "entity": "青云梯",
+      "brand": "青云梯",
+      "separator": "",
+      "path": "index.html",
+      "hash": "006bf1b344432a73f7781b15618b5b903db963fc4b4ea82870d5409c2c6fdbbe",
+      "content": {
+        "keyword1": "青云梯",
+        "keyword2": "",
+        "primary_entity": "青云梯",
+        "plans": [],
+        "clients": [],
+        "_offline": false,
+        "content": {
+          "AI_HERO_INTRO": "青云梯提供专业的VPN网络加速服务，让您畅享高速稳定的互联网体验。支持多种设备，多种套餐可选。",
+          "AI_DESCRIPTION": "青云梯提供专业的VPN网络加速服务，让您畅享高速稳定的互联网体验。支持多种设备，多种套餐可选。"
+        },
+        "_brand_page": {
+          "version": 1,
+          "body": "\n\n\n\n\n\n\n\n\n\n\n\n\n<style>\nbody {\n    font-family: system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, sans-serif;\n    line-height: 1.6;\n    color: #333;\n    background-color: #f5f5f5;\n    margin: 0;\n    padding: 0;\n}\nheader {\n    background: white;\n    box-shadow: 0 2px 10px rgba(0,0,0,0.1);\n    position: sticky;\n    top: 0;\n    z-index: 10;\n}\n.navbar {\n    max-width: 1200px;\n    margin: 0 auto;\n    padding: 1rem 2rem;\n    display: flex;\n    justify-content: space-between;\n    align-items: center;\n}\n.logo {\n    font-size: 1.8rem;\n    font-weight: bold;\n    color: #6B46C1;\n    text-decoration: none;\n}\n.nav-links {\n    display: flex;\n    gap: 2rem;\n}\n.nav-links a {\n    text-decoration: none;\n    color: #333;\n    font-weight: 500;\n}\n.nav-links a:hover {\n    color: #6B46C1;\n}\nmain {\n    max-width: 1200px;\n    margin: 0 auto;\n    padding: 2rem;\n}\n.hero {\n    background: linear-gradient(135deg, #6B46C1, #e0d4ff);\n    color: white;\n    padding: 5rem 2rem;\n    text-align: center;\n    border-radius: 8px;\n    margin-bottom: 3rem;\n}\n.hero h1 {\n    font-size: 3rem;\n    margin-bottom: 1rem;\n}\n.hero p {\n    font-size: 1.2rem;\n    max-width: 800px;\n    margin: 0 auto;\n}\n.section {\n    display: flex;\n    flex-direction: column;\n    gap: 2rem;\n    margin-bottom: 3rem;\n}\n@media (min-width: 768px) {\n    .section {\n        flex-direction: row;\n    }\n}\n.section-content {\n    flex: 1;\n}\n.section-image {\n    flex: 1;\n    background: #e0d4ff;\n    height: 300px;\n    border-radius: 8px;\n}\nh2 {\n    color: #6B46C1;\n    border-bottom: 2px solid #e0d4ff;\n    padding-bottom: 0.5rem;\n}\np {\n    margin-bottom: 1rem;\n}\nul {\n    padding-left: 1.5rem;\n}\nli {\n    margin-bottom: 0.5rem;\n}\n.plans-container {\n    display: grid;\n    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));\n    gap: 2rem;\n}\n.plan-card {\n    background: white;\n    border-radius: 8px;\n    padding: 2rem;\n    box-shadow: 0 4px 6px rgba(0,0,0,0.1);\n    border: 1px solid #e0d4ff;\n}\n.plan-card h3 {\n    color: #6B46C1;\n}\n.faq {\n    margin-bottom: 1.5rem;\n}\ndetails {\n    background: white;\n    border-radius: 8px;\n    padding: 1rem;\n    margin-bottom: 1rem;\n}\nsummary {\n    font-weight: bold;\n    cursor: pointer;\n    list-style: none;\n    padding: 1rem;\n    border-bottom: 1px solid #eee;\n}\nsummary::-webkit-details-marker {\n    display: none;\n}\nfooter {\n    background: #333;\n    color: white;\n    padding: 2rem;\n    text-align: center;\n}\n.footer-links {\n    display: flex;\n    justify-content: center;\n    gap: 2rem;\n    flex-wrap: wrap;\n}\n.footer-links a {\n    color: #e0d4ff;\n    text-decoration: none;\n}\nfooter p {\n    margin-top: 1rem;\n}\n@media (max-width: 768px) {\n    .navbar .nav-links {\n        display: none;\n    }\n    .section {\n        flex-direction: column;\n    }\n}\n</style>\n\n\n<header>\n    <nav class=\"navbar\">\n        <a href=\"#\" class=\"logo\">青云梯</a>\n        <div class=\"nav-links\">\n            <a href=\"#intro\">品牌简介</a>\n            <a href=\"#usage\">使用场景</a>\n            <a href=\"#plans\">套餐对比</a>\n            <a href=\"#faq\">FAQ</a>\n        </div>\n    </nav>\n</header>\n<main>\n    <section class=\"hero\">\n        <h1>青云梯</h1>\n        <p>专业VPN网络加速器<br>稳定高速，畅享无界网络</p>\n    </section>\n    <section id=\"intro\" class=\"section\">\n        <div class=\"section-content\">\n            <h2>品牌简介</h2>\n            <p>青云梯是一款专注于VPN网络加速的服务，提供安全可靠的代理加速方案，帮助用户突破网络限制，获得流畅的浏览体验。</p>\n        </div>\n        <div class=\"section-image\"></div>\n    </section>\n    <section id=\"usage\" class=\"section\">\n        <div class=\"section-content\">\n            <h2>使用场景</h2>\n            <p>青云梯适用于以下场景：</p>\n            <ul>\n                <li>家庭网络加速</li>\n                <li>跨境电商购物</li>\n                <li>远程办公</li>\n                <li>海外留学</li>\n                <li>旅行出差</li>\n            </ul>\n        </div>\n        <div class=\"section-image\"></div>\n    </section>\n    <section id=\"howto\" class=\"section\">\n        <div class=\"section-content\">\n            <h2>操作说明</h2>\n            <p>使用青云梯非常简单：</p>\n            <ol>\n                <li>访问官网下载官方客户端</li>\n                <li>注册并登录账号</li>\n                <li>选择适合的套餐进行订阅</li>\n                <li>安装并启动客户端</li>\n                <li>连接加速节点即可</li>\n            </ol>\n        </div>\n        <div class=\"section-image\"></div>\n    </section>\n    <section id=\"plans\" class=\"section\">\n        <div class=\"section-content\">\n            <h2>套餐对比</h2>\n            <p>选择适合您的套餐方案：</p>\n            {{PLANS_HTML}}\n        </div>\n        <div class=\"section-image\"></div>\n    </section>\n    <section id=\"faq\" class=\"section\">\n        <div class=\"section-content\">\n            <h2>常见问题</h2>\n            <div class=\"faq\">\n                <details>\n                    <summary>什么是青云梯？</summary>\n                    <p>青云梯是一款专业的VPN网络加速器，旨在为用户提供稳定、安全的网络连接服务，帮助您轻松突破地域限制，获得高速稳定的上网体验。</p>\n                </details>\n            </div>\n            <div class=\"faq\">\n                <details>\n                    <summary>如何注册账号？</summary>\n                    <p>请访问官网首页，点击注册按钮填写必要信息即可完成注册。注册后即可查看套餐详情并进行订阅。</p>\n                </details>\n            </div>\n            <div class=\"faq\">\n                <details>\n                    <summary>支持哪些设备？</summary>\n                    <p>青云梯支持Windows、Mac、iOS、Android等多种主流操作系统，客户端兼容性良好。</p>\n                </details>\n            </div>\n            <div class=\"faq\">\n                <details>\n                    <summary>套餐类型有哪些？</summary>\n                    <p>目前青云梯提供多种套餐方案，包括基础版、标准版和尊享版，满足不同用户需求。</p>\n                </details>\n            </div>\n            <div class=\"faq\">\n                <details>\n                    <summary>如何下载客户端？</summary>\n                    <p>请访问官网下载页面或使用下方客户端下载模块获取官方客户端。</p>\n                </details>\n            </div>\n        </div>\n    </section>\n    <section id=\"clients\" class=\"section\">\n        <div class=\"section-content\">\n            <h2>客户端下载</h2>\n            {{CLIENTS_HTML}}\n        </div>\n        <div class=\"section-image\"></div>\n    </section>\n</main>\n<footer>\n    <div class=\"footer-links\">\n        <a href=\"#intro\">品牌简介</a>\n        <a href=\"#usage\">使用场景</a>\n        <a href=\"#plans\">套餐对比</a>\n        <a href=\"#faq\">FAQ</a>\n    </div>\n    <p>© 2024 青云梯. 保留所有权利.</p>\n</footer>\n\n",
+          "hash": "af8ab319b5c3e2ce0aa7ae4ccc5030a8a067a2aeb23476b661784971ae6a1fb1",
+          "seo": {
+            "title": "青云梯 - VPN网络加速器官网下载与套餐订阅",
+            "keywords": "青云梯,VPN,梯子,机场,加速器,客户端下载,套餐",
+            "description": "青云梯提供专业的VPN网络加速服务，让您畅享高速稳定的互联网体验。支持多种设备，多种套餐可选。"
+          },
+          "provider": "grok"
+        }
+      }
+    }
+  ],
+  "domain": {
+    "apex": "kecawnb.cn",
+    "host": "zh.kecawnb.cn",
+    "kind": "subdomain",
+    "candidate_roots_ref": "subdomain_roots:91e741dce7c147d9ce91af6f84daa678dae755807d903b04925261e0a3a8d804"
+  },
+  "friendlinks": [
+    {
+      "host": "kecawnb.cn",
+      "url": "https://kecawnb.cn/",
+      "label": "MIMEMI",
+      "apex": "kecawnb.cn",
+      "kind": null,
+      "identity": "jichangl1/page-a5340f6f5fd1c55a288e299b"
+    },
+    {
+      "host": "00ah6.cn",
+      "url": "https://00ah6.cn/",
+      "label": "SSHUB",
+      "apex": "00ah6.cn",
+      "kind": null,
+      "identity": "erjwrgjj/page-6141714b7a0f264666643c94"
+    },
+    {
+      "host": "01kmph.cn",
+      "url": "https://01kmph.cn/",
+      "label": "WeGo",
+      "apex": "01kmph.cn",
+      "kind": null,
+      "identity": "wbwftxwku/page-680ee6fa2562d6d22ba5a121"
+    }
+  ],
+  "file_hashes": {
+    "index.html": "bfc2eb49a9e432f28c07b1c17dc0d1153488a854d54ad14d5796ce8c47cc2021",
+    "sitemap.xml": "9d16ae4e218a5299666d57ed1fca5e16e4114d48e87d987a60ed8c7e2aa944c1",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "4ae6a3ba3341b4c37a8168481afc708b6312cab5b77c1147f228c1e45f3712d5",
+    "robots.txt": "0f06f3060d98665cfa85b312c8fb9c6e6cce4a1ff48e60d4aae922e0b70988a5",
+    "9d89c0079f4ae7e3f68a88cde463ad1c.txt": "a333727e0e436def267ba51b9e392aa6c7a4f0bb24d5176fd1fad7acb944f735"
+  },
+  "revision": "3dc1a2c36d33ad906956cbdd71373ebe787866bda0cccf2cb786c73b10ba082e"
+}
